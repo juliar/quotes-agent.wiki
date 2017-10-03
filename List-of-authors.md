@@ -1,25 +1,25 @@
 * Ada Lovelace
-* Caroline Herschel
-* Emilie du Chatelet
-* Mary Somerville
-* Maria Mitchell
-* Lise Meitner
-* Irene Joliot-Curie
+* Aprille Ericsson-Jackson
 * Barbara McClintock
+* Caroline Herschel
+* Cher Wang
 * Dorothy Hodgkin
-* Rosalind Franklin
 * Elizabeth Blackwell
 * Elizabeth Garrett
-* Marie Curie
+* Emilie du Chatelet
 * Florence Nightingale
-* Kimberly Bryant
-* Reshma Saujani
-* Aprille Ericsson-Jackson
-* Mae Jemison
-* Katherine Johnson
-* Maggie Aderin-Pocock
 * Grace Hopper
+* Irene Joliot-Curie
 * Jenny Lee
-* Cher Wang
+* Katherine Johnson
 * Katia Beauchamp
+* Kimberly Bryant
+* Lise Meitner
+* Mae Jemison
+* Maggie Aderin-Pocock
+* Maria Mitchell
+* Marie Curie
+* Mary Somerville
 * Natalia Oberti Noguera
+* Reshma Saujani
+* Rosalind Franklin
