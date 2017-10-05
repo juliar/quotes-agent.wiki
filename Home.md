@@ -2,7 +2,7 @@ Welcome to the site for the ["Building a Conversational Agent" workshop](https:/
 
 Here you'll find resources for the workshop:
 
-* [Tutorial](https://github.com/juliar/quotes-agent/raw/master/BuildingAConversationalAgentTutorial.pdf)
+* [Tutorial](https://goo.gl/uUS8F7)
 * [List of authors](https://github.com/juliar/quotes-agent/wiki/List-of-authors)
 * [List of topics](https://github.com/juliar/quotes-agent/wiki/List-of-topics)
 * [Full quotes spreadsheet](https://github.com/juliar/quotes-agent/blob/master/quotes.csv)
